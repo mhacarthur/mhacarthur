@@ -18,3 +18,7 @@ My GitHub Stats <img src = "https://i.pinimg.com/originals/65/c4/f4/65c4f452571b
 mhacarthur/mhacarthur is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhacarthur&layout=compact&hide_border=true&langs_count=8" />
+</p>
