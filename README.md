@@ -13,12 +13,13 @@ Research Gate: [https://www.researchgate.net/profile/C-Arturo-P](https://www.res
 <img height="50%" width="auto" src="https://github-readme-streak-stats.herokuapp.com/?user=mhacarthur" alt="Gift's LangStat" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhacarthur&layout=compact&hide_border=true&langs_count=8" />
+</p>
+
 <!---
 My GitHub Stats <img src = "https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width = 35px>
 mhacarthur/mhacarthur is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhacarthur&layout=compact&hide_border=true&langs_count=8" />
-</p>
